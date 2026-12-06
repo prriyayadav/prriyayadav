@@ -1,22 +1,119 @@
+# 💫 About Me
 
-# 💫 About Me:
-## 🌱 Add a small introduction<br><br>Hi! I'm **Priya Yadav**, a Computer Science student passionate about exploring the world of technology, data, and intelligent systems. I enjoy learning how programming, mathematics, and data can come together to solve real-world problems and create meaningful digital solutions.<br><br>My interests lie in **Artificial Intelligence, Machine Learning, Data Analytics, and Data Science**. I'm particularly curious about how machines learn from data, how patterns can reveal valuable insights, and how AI can be used to make technology smarter, more efficient, and more accessible.<br><br>I'm currently building my foundation in programming, data analysis, and statistical thinking while exploring projects that help me apply what I learn in practice. I believe in learning by building, experimenting, and continuously improving.<br><br>## 💚 About Me<br><br>🔭 **I'm currently working on**  <br>Developing my programming and data analytics skills while building beginner-friendly projects in Python, SQL, Excel, and Power BI. I'm also exploring how data-driven applications and AI-based solutions can address real-world challenges.<br><br>👯 **I'm looking to collaborate on**  <br>AI/ML beginner projects, data analytics projects, open-source contributions, hackathons, and technology-based solutions that create a positive social impact.<br><br>🤝 **I'm looking for help with**  <br>Understanding machine learning algorithms, improving my statistical and mathematical foundations, learning data preprocessing and feature engineering, exploring AI research, and developing strong end-to-end data science projects.<br><br>🌱 **I'm currently learning**  <br>- Python for programming, data analysis, and automation<br>- SQL for database querying and data manipulation<br>- Excel and Power BI for data cleaning, visualization, and business intelligence<br>- NumPy and Pandas for numerical computing and data analysis<br>- Matplotlib and Seaborn for data visualization<br>- Statistics and probability for understanding data<br>- Machine Learning fundamentals, including regression, classification, and clustering<br>- Artificial Intelligence concepts and their practical applications<br>- Data cleaning, exploratory data analysis (EDA), and extracting meaningful insights from datasets<br><br>💬 **Ask me about**  <br>Python, SQL, Data Analytics, Artificial Intelligence, Machine Learning, Data Science, beginner programming projects, robotics, and my journey of exploring technology and building meaningful projects.<br><br>⚡ **Fun fact**  <br>I'm curious about almost everything! I love learning about history and different cultures, exploring fascinating theories I come across online, discovering the world of robotics, and playing chess. I enjoy connecting ideas from different fields and wondering how the world works beyond what we already know.
+Hi! I'm **Priya Yadav**, a Computer Applications student passionate about technology, data, and intelligent systems.
 
+I enjoy exploring how programming, mathematics, and data come together to solve real-world problems and create meaningful digital solutions.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/priya-yadav-75ba10360) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyaayadavv2906@gmail.com) 
+My interests include **Artificial Intelligence, Machine Learning, Data Analytics, and Data Science**. I'm particularly curious about how machines learn from data, how patterns reveal valuable insights, and how AI can make technology smarter, more efficient, and accessible.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
+I'm currently strengthening my programming, analytical, and statistical foundations while building projects that allow me to apply what I learn in practice. I believe in learning by building, experimenting, and continuously improving.
 
-## 📊 GitHub Stats
+## 🌱 What I'm Currently Doing
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prriyayadav&show_icons=true&theme=dark)
+- Developing my programming and data analytics skills.
+- Building projects using Python, SQL, Excel, and Power BI.
+- Practicing data cleaning, exploratory data analysis, and statistical analysis.
+- Exploring AI and Machine Learning concepts.
+- Improving my problem-solving and analytical thinking.
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=prriyayadav&theme=dark)
+## 🔭 Areas of Interest
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav&layout=compact&theme=dark)
+- Artificial Intelligence and Machine Learning
+- Data Analytics and Data Science
+- Statistical Analysis and Data Visualization
+- Automation and Intelligent Systems
+- Robotics and Emerging Technologies
+
+## 👯 Looking to Collaborate On
+
+- Beginner-friendly AI/ML projects
+- Data analytics and visualization projects
+- Open-source contributions
+- Hackathons and collaborative development
+- Technology-driven solutions with positive social impact
+
+## 🤝 Currently Improving
+
+- Understanding machine learning algorithms and their applications.
+- Strengthening mathematical and statistical foundations.
+- Learning data preprocessing and feature engineering.
+- Exploring AI research and practical implementations.
+- Developing end-to-end data science projects.
+
+## 📚 Currently Learning
+
+- **Programming:** Python, SQL, and problem-solving.
+- **Data Analysis:** NumPy, Pandas, and exploratory data analysis.
+- **Visualization:** Matplotlib, Seaborn, Excel, and Power BI.
+- **Databases:** MySQL and database management.
+- **Statistics:** Probability, descriptive statistics, and hypothesis testing.
+- **Machine Learning:** Regression, classification, and clustering fundamentals.
+- **Development Tools:** Git, GitHub, and Linux.
+
+## 💬 Ask Me About
+
+Python, SQL, beginner data analytics projects, programming fundamentals, technology, robotics, and my journey of exploring the world of computer science.
+
+## ⚡ Beyond Technology
+
+I'm curious about almost everything! I enjoy reading novels, drawing, singing, exploring history and different cultures, discovering fascinating theories, and playing chess.
+
+I love connecting ideas from different fields and understanding how the world works beyond what we already know.
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=prriyayadav&color=0e75b6&style=flat)
+# 🌐 Connect With Me
+
+
+
+
+
+---
+
+# 💻 Tech Stack
+
+### Programming Languages
+
+
+
+
+
+
+\
+
+
+### Data Analytics & Visualization
+
+
+
+
+\
+
+
+### Databases & Development Tools
+
+
+
+
+\
+
+
+---
+
+# 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=prriyayadav&show_icons=true&theme=dark&hide_border=true&cache_seconds=21600](https://github-readme-stats.vercel.app/api?username=prriyayadav\&show_icons=true\&theme=dark\&hide_border=true\&cache_seconds=21600)" alt="GitHub Statistics" />
+\</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=prriyayadav&theme=dark&hide_border=true](https://streak-stats.demolab.com/?user=prriyayadav\&theme=dark\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav&layout=compact&theme=dark&hide_border=true&cache_seconds=21600](https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav\&layout=compact\&theme=dark\&hide_border=true\&cache_seconds=21600)" alt="Most Used Programming Languages" /> \</p>
+
+---
+
+# 👀 Profile Visitors
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=prriyayadav&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=prriyayadav\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
+
+\<p align="center">   \<i>Always learning. Always building. Always curious.\</i> \</p>
