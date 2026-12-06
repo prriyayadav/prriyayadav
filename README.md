@@ -60,60 +60,52 @@ I'm curious about almost everything! I enjoy reading novels, drawing, singing, e
 
 I love connecting ideas from different fields and understanding how the world works beyond what we already know.
 
----
-
-# 🌐 Connect With Me
-
-
-
-
-
----
-
 # 💻 Tech Stack
 
 ### Programming Languages
 
-
-
-
-
-
-\
-
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Data Analytics & Visualization
 
-
-
-
-\
-
+![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### Databases & Development Tools
 
-
-
-
-\
-
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
 ---
 
 # 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=prriyayadav&show_icons=true&theme=dark&hide_border=true&cache_seconds=21600](https://github-readme-stats.vercel.app/api?username=prriyayadav\&show_icons=true\&theme=dark\&hide_border=true\&cache_seconds=21600)" alt="GitHub Statistics" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prriyayadav&show_icons=true&theme=dark&hide_border=true&cache_seconds=21600)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=prriyayadav&theme=dark&hide_border=true](https://streak-stats.demolab.com/?user=prriyayadav\&theme=dark\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=prriyayadav&theme=dark&hide_border=true)
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav&layout=compact&theme=dark&hide_border=true&cache_seconds=21600](https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav\&layout=compact\&theme=dark\&hide_border=true\&cache_seconds=21600)" alt="Most Used Programming Languages" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prriyayadav&layout=compact&theme=dark&hide_border=true&cache_seconds=21600)
 
 ---
 
 # 👀 Profile Visitors
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=prriyayadav&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=prriyayadav\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=prriyayadav&color=0e75b6&style=flat)
 
-\<p align="center">   \<i>Always learning. Always building. Always curious.\</i> \</p>
+---
+
+<p align="center">
+  <i>Always learning. Always building. Always curious.</i>
+</p>
